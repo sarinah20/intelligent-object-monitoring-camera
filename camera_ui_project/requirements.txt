@@ -1,0 +1,14 @@
+customtkinter
+filterpy
+lap
+matplotlib
+numpy
+opencv-contrib-python
+Pillow
+plyer
+PyYAML
+requests
+scipy
+torch
+torchvision
+ultralytics
