@@ -96,8 +96,8 @@ Smart_camera/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Smart_camera.git
-cd Smart_camera
+git clone https://github.com/sarinah20/intelligent-object-monitoring-camera.git
+cd intelligent-object-monitoring-camera
 ```
 
 ### 2. Create and Activate a Virtual Environment
